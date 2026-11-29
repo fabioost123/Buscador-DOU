@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-28T15:41:35-03:00",
+ "gerado_em": "2026-11-29T16:01:06-03:00",
  "keywords": [
   "Capitão Leônidas Marques",
   "atenção primária",
@@ -1384,6 +1384,19 @@
  ],
  "runs": [
   {
+   "id": "r20261129160106",
+   "started_at": "2026-11-29T16:01:06-03:00",
+   "status": "erro",
+   "fontes": [
+    "DOU",
+    "Notas MS"
+   ],
+   "varridas": 0,
+   "total_encontradas": 0,
+   "novas": 0,
+   "erro": "Notas MS 2026 (item 0): ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+  },
+  {
    "id": "r20261128154135",
    "started_at": "2026-11-28T15:41:35-03:00",
    "status": "erro",
@@ -2147,19 +2160,6 @@
    ],
    "varridas": 758,
    "total_encontradas": 8,
-   "novas": 1,
-   "erro": null
-  },
-  {
-   "id": "r20260930134105",
-   "started_at": "2026-09-30T13:41:05-03:00",
-   "status": "concluida",
-   "fontes": [
-    "DOU",
-    "Notas MS"
-   ],
-   "varridas": 804,
-   "total_encontradas": 7,
    "novas": 1,
    "erro": null
   }
