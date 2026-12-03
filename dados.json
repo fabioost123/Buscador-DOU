@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-02T05:30:55-03:00",
+ "gerado_em": "2026-12-03T10:07:39-03:00",
  "keywords": [
   "Capitão Leônidas Marques",
   "atenção primária",
@@ -18,6 +18,27 @@
   "DO1"
  ],
  "pubs": [
+  {
+   "id": "nms-6336377f0e86",
+   "fonte": "Notas MS",
+   "titulo": "Nota Técnica nº 87/2026-CGARB/DEDT/SVSA/MS",
+   "tipo": "Nota Técnica",
+   "orgao": "Ministério da Saúde",
+   "hierarquia": "CGARB/DEDT/SVSA/MS",
+   "detalhe": "CGARB/DEDT/SVSA/MS",
+   "resumo": "Trata da classificação de áreas prioritárias para intensificação das ações de vigilância, assistência e imunização contra a febre amarela no período de monitoramento 2026/2027 (julho de 2026 a junho de 2027), com base nas análises do Grupo de Modelagem de Febre Amarela (GRUMFA).",
+   "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-no-87-2026.pdf/view",
+   "secao": "",
+   "edicao": "",
+   "pagina": "",
+   "data_publicacao": "2026-12-02",
+   "first_seen_at": "2026-12-02",
+   "palavras": [],
+   "nivel": "baixo",
+   "motivo": "Não foi possível confirmar município, abrangência geral ou programa específico aplicável.",
+   "impacto": "Impacto municipal não identificado automaticamente.",
+   "tema": "Trata da classificação de áreas prioritárias para intensificação das ações de…"
+  },
   {
    "id": "nms-89d6ab7f8e49",
    "fonte": "Notas MS",
@@ -1558,6 +1579,19 @@
  ],
  "runs": [
   {
+   "id": "r20261203100739",
+   "started_at": "2026-12-03T10:07:39-03:00",
+   "status": "parcial",
+   "fontes": [
+    "DOU",
+    "Notas MS"
+   ],
+   "varridas": 30,
+   "total_encontradas": 9,
+   "novas": 1,
+   "erro": "DOU DO1 de 03/12/2026: não encontrei a lista de matérias na página (o site pode ter mudado a estrutura ou bloqueado o acesso automático) | DOU DO1 de 02/12/2026: não encontrei a lista de matérias na página (o site pode ter mudado a estrutura ou bloqueado o acesso automático)"
+  },
+  {
    "id": "r20261202053055",
    "started_at": "2026-12-02T05:30:55-03:00",
    "status": "parcial",
@@ -2322,19 +2356,6 @@
    "varridas": 30,
    "total_encontradas": 12,
    "novas": 0,
-   "erro": null
-  },
-  {
-   "id": "r20261003120322",
-   "started_at": "2026-10-03T12:03:22-03:00",
-   "status": "concluida",
-   "fontes": [
-    "DOU",
-    "Notas MS"
-   ],
-   "varridas": 445,
-   "total_encontradas": 14,
-   "novas": 2,
    "erro": null
   }
  ]
