@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-03T10:07:39-03:00",
+ "gerado_em": "2026-12-04T16:36:53-03:00",
  "keywords": [
   "Capitão Leônidas Marques",
   "atenção primária",
@@ -18,6 +18,90 @@
   "DO1"
  ],
  "pubs": [
+  {
+   "id": "nms-b3620fb8e317",
+   "fonte": "Notas MS",
+   "titulo": "Nota Técnica nº 87/2026-COAFMO/CGAFAE/DAF/SCTIE/MS",
+   "tipo": "Nota Técnica",
+   "orgao": "Ministério da Saúde",
+   "hierarquia": "COAFMO/CGAFAE/DAF/SCTIE/MS",
+   "detalhe": "COAFMO/CGAFAE/DAF/SCTIE/MS",
+   "resumo": "Orientações para a operacionalização da disponibilização do medicamento Abemaciclibe no âmbito do Componente da Assistência Farmacêutica em Oncologia (AF-Onco) do SUS.",
+   "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-no-87-2026-1.pdf/view",
+   "secao": "",
+   "edicao": "",
+   "pagina": "",
+   "data_publicacao": "2026-12-04",
+   "first_seen_at": "2026-12-04",
+   "palavras": [],
+   "nivel": "baixo",
+   "motivo": "Não foi possível confirmar município, abrangência geral ou programa específico aplicável.",
+   "impacto": "Impacto municipal não identificado automaticamente.",
+   "tema": "Orientações para a operacionalização da disponibilização do medicamento…"
+  },
+  {
+   "id": "nms-a18ddc25c2f9",
+   "fonte": "Notas MS",
+   "titulo": "Nota Técnica Conjunta nº 419/2026-CGADOM/CGAH/CGURG/REDEALYNE/DAHUD/SAES/MS",
+   "tipo": "Nota Técnica Conjunta",
+   "orgao": "Ministério da Saúde",
+   "hierarquia": "CGADOM/CGAH/CGURG/REDEALYNE/DAHUD/SAES/MS",
+   "detalhe": "CGADOM/CGAH/CGURG/REDEALYNE/DAHUD/SAES/MS",
+   "resumo": "Recomendações para a organização da assistência às pessoas em Ventilação Mecânica Domiciliar no âmbito do Serviço de Atenção Domiciliar do Programa Melhor em Casa.",
+   "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-conjunta-no-419-2026-dahud-saes-ms.pdf/view",
+   "secao": "",
+   "edicao": "",
+   "pagina": "",
+   "data_publicacao": "2026-12-03",
+   "first_seen_at": "2026-12-03",
+   "palavras": [],
+   "nivel": "baixo",
+   "motivo": "Não foi possível confirmar município, abrangência geral ou programa específico aplicável.",
+   "impacto": "Impacto municipal não identificado automaticamente.",
+   "tema": "Recomendações para a organização da assistência às pessoas em Ventilação…"
+  },
+  {
+   "id": "nms-d6256721986e",
+   "fonte": "Notas MS",
+   "titulo": "Nota Técnica nº 91/2026 - COAFMO/CGAFAE/DAF/SCTIE/MS",
+   "tipo": "Nota Técnica",
+   "orgao": "Ministério da Saúde",
+   "hierarquia": "COAFMO/CGAFAE/DAF/SCTIE/MS",
+   "detalhe": "COAFMO/CGAFAE/DAF/SCTIE/MS",
+   "resumo": "Orientações transitórias para a operacionalização da disponibilização do medicamento acetato de lanreotida no âmbito da Assistência Farmacêutica em Oncologia (AF-Onco).",
+   "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-no-91-2026-coafmo-cgafae-daf-sctie-ms.pdf/view",
+   "secao": "",
+   "edicao": "",
+   "pagina": "",
+   "data_publicacao": "2026-12-03",
+   "first_seen_at": "2026-12-03",
+   "palavras": [],
+   "nivel": "baixo",
+   "motivo": "Não foi possível confirmar município, abrangência geral ou programa específico aplicável.",
+   "impacto": "Impacto municipal não identificado automaticamente.",
+   "tema": "Orientações transitórias para a operacionalização da disponibilização do…"
+  },
+  {
+   "id": "nms-c1f00316dbf4",
+   "fonte": "Notas MS",
+   "titulo": "Nota Técnica nº 89/2026 - COAFMO/CGAFAE/DAF/SCTIE/MS",
+   "tipo": "Nota Técnica",
+   "orgao": "Ministério da Saúde",
+   "hierarquia": "COAFMO/CGAFAE/DAF/SCTIE/MS",
+   "detalhe": "COAFMO/CGAFAE/DAF/SCTIE/MS",
+   "resumo": "Orientações acerca da operacionalização da disponibilização do medicamento cloridrato de pazopanibe no âmbito da Assistência Farmacêutica em Oncologia (AF-Onco) para o tratamento do carcinoma renal de células claras metastático.",
+   "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-no-89-2026.pdf/view",
+   "secao": "",
+   "edicao": "",
+   "pagina": "",
+   "data_publicacao": "2026-12-03",
+   "first_seen_at": "2026-12-03",
+   "palavras": [],
+   "nivel": "baixo",
+   "motivo": "Não foi possível confirmar município, abrangência geral ou programa específico aplicável.",
+   "impacto": "Impacto municipal não identificado automaticamente.",
+   "tema": "Orientações acerca da operacionalização da disponibilização do medicamento…"
+  },
   {
    "id": "nms-6336377f0e86",
    "fonte": "Notas MS",
@@ -1579,6 +1663,19 @@
  ],
  "runs": [
   {
+   "id": "r20261204163653",
+   "started_at": "2026-12-04T16:36:53-03:00",
+   "status": "parcial",
+   "fontes": [
+    "DOU",
+    "Notas MS"
+   ],
+   "varridas": 30,
+   "total_encontradas": 13,
+   "novas": 4,
+   "erro": "DOU DO1 de 04/12/2026: 404 Client Error: Not Found for url: https://www.in.gov.br/leiturajornal?data=04-12-2026&secao=do1 | DOU DO1 de 03/12/2026: 404 Client Error: Not Found for url: https://www.in.gov.br/leiturajornal?data=03-12-2026&secao=do1"
+  },
+  {
    "id": "r20261203100739",
    "started_at": "2026-12-03T10:07:39-03:00",
    "status": "parcial",
@@ -2341,19 +2438,6 @@
     "Notas MS"
    ],
    "varridas": 411,
-   "total_encontradas": 12,
-   "novas": 0,
-   "erro": null
-  },
-  {
-   "id": "r20261004124039",
-   "started_at": "2026-10-04T12:40:39-03:00",
-   "status": "concluida",
-   "fontes": [
-    "DOU",
-    "Notas MS"
-   ],
-   "varridas": 30,
    "total_encontradas": 12,
    "novas": 0,
    "erro": null
