@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-04T16:36:53-03:00",
+ "gerado_em": "2026-12-05T16:06:54-03:00",
  "keywords": [
   "Capitão Leônidas Marques",
   "atenção primária",
@@ -1663,6 +1663,19 @@
  ],
  "runs": [
   {
+   "id": "r20261205160654",
+   "started_at": "2026-12-05T16:06:54-03:00",
+   "status": "parcial",
+   "fontes": [
+    "DOU",
+    "Notas MS"
+   ],
+   "varridas": 30,
+   "total_encontradas": 13,
+   "novas": 0,
+   "erro": "DOU DO1 de 04/12/2026: 404 Client Error: Not Found for url: https://www.in.gov.br/leiturajornal?data=04-12-2026&secao=do1"
+  },
+  {
    "id": "r20261204163653",
    "started_at": "2026-12-04T16:36:53-03:00",
    "status": "parcial",
@@ -2427,19 +2440,6 @@
    "varridas": 696,
    "total_encontradas": 13,
    "novas": 1,
-   "erro": null
-  },
-  {
-   "id": "r20261005163125",
-   "started_at": "2026-10-05T16:31:25-03:00",
-   "status": "concluida",
-   "fontes": [
-    "DOU",
-    "Notas MS"
-   ],
-   "varridas": 411,
-   "total_encontradas": 12,
-   "novas": 0,
    "erro": null
   }
  ]
