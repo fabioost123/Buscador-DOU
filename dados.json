@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-07T21:20:47-03:00",
+ "gerado_em": "2026-12-08T19:13:19-03:00",
  "keywords": [
   "Capitão Leônidas Marques",
   "atenção primária",
@@ -18,6 +18,69 @@
   "DO1"
  ],
  "pubs": [
+  {
+   "id": "nms-96a4081ed1bc",
+   "fonte": "Notas MS",
+   "titulo": "Nota Técnica nº 103/2026-CGVAM/DVSAT/SVSA/MS",
+   "tipo": "Nota Técnica",
+   "orgao": "Ministério da Saúde",
+   "hierarquia": "CGVAM/DVSAT/SVSA/MS",
+   "detalhe": "CGVAM/DVSAT/SVSA/MS",
+   "resumo": "Apresenta orientações para a proteção da saúde segundo as categorias do Índice de Qualidade do Ar (IQAr), destinadas à população e ao apoio à atuação dos gestores e das equipes de saúde.",
+   "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-no-103-2026.pdf/view",
+   "secao": "",
+   "edicao": "",
+   "pagina": "",
+   "data_publicacao": "2026-12-08",
+   "first_seen_at": "2026-12-08",
+   "palavras": [],
+   "nivel": "baixo",
+   "motivo": "Não foi possível confirmar município, abrangência geral ou programa específico aplicável.",
+   "impacto": "Impacto municipal não identificado automaticamente.",
+   "tema": "Apresenta orientações para a proteção da saúde segundo as categorias do Índice…"
+  },
+  {
+   "id": "nms-2ee861f0ca62",
+   "fonte": "Notas MS",
+   "titulo": "Nota Técnica Conjunta nº 455/2026-DAF/SCTIE/DECAN/DRAC/SAES/MS",
+   "tipo": "Nota Técnica Conjunta",
+   "orgao": "Ministério da Saúde",
+   "hierarquia": "DAF/SCTIE/DECAN/DRAC/SAES/MS",
+   "detalhe": "DAF/SCTIE/DECAN/DRAC/SAES/MS",
+   "resumo": "Orientações aos demais estabelecimentos de saúde habilitados em oncologia quanto à disponibilização dos medicamentos e ao registro da produção assistencial durante o período de transição para a implementação do AF-Onco.",
+   "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-conjunta-no-455-2026-daf-sctie-decan-drac-saes.pdf/view",
+   "secao": "",
+   "edicao": "",
+   "pagina": "",
+   "data_publicacao": "2026-12-08",
+   "first_seen_at": "2026-12-08",
+   "palavras": [],
+   "nivel": "baixo",
+   "motivo": "Não foi possível confirmar município, abrangência geral ou programa específico aplicável.",
+   "impacto": "Impacto municipal não identificado automaticamente.",
+   "tema": "Orientações aos demais estabelecimentos de saúde habilitados em oncologia…"
+  },
+  {
+   "id": "nms-81cfde69306f",
+   "fonte": "Notas MS",
+   "titulo": "Nota Técnica nº 86/2026-CGARB/DEDT/SVSA/MS",
+   "tipo": "Nota Técnica",
+   "orgao": "Ministério da Saúde",
+   "hierarquia": "CGARB/DEDT/SVSA/MS",
+   "detalhe": "CGARB/DEDT/SVSA/MS",
+   "resumo": "Ações de prevenção e investigação a serem adotadas diante da ocorrência de epizootias (adoecimento e/ou morte) em primatas não-humanos (PNH) para redução do risco de febre amarela na população humana.",
+   "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-no-86-2026.pdf/view",
+   "secao": "",
+   "edicao": "",
+   "pagina": "",
+   "data_publicacao": "2026-12-08",
+   "first_seen_at": "2026-12-08",
+   "palavras": [],
+   "nivel": "baixo",
+   "motivo": "Não foi possível confirmar município, abrangência geral ou programa específico aplicável.",
+   "impacto": "Impacto municipal não identificado automaticamente.",
+   "tema": "Ações de prevenção e investigação a serem adotadas diante da ocorrência de…"
+  },
   {
    "id": "nms-d633615feb2c",
    "fonte": "Notas MS",
@@ -1686,6 +1749,19 @@
  ],
  "runs": [
   {
+   "id": "r20261208191319",
+   "started_at": "2026-12-08T19:13:19-03:00",
+   "status": "parcial",
+   "fontes": [
+    "DOU",
+    "Notas MS"
+   ],
+   "varridas": 30,
+   "total_encontradas": 17,
+   "novas": 3,
+   "erro": "DOU DO1 de 08/12/2026: não encontrei a lista de matérias na página (o site pode ter mudado a estrutura ou bloqueado o acesso automático) | DOU DO1 de 07/12/2026: não encontrei a lista de matérias na página (o site pode ter mudado a estrutura ou bloqueado o acesso automático)"
+  },
+  {
    "id": "r20261207212047",
    "started_at": "2026-12-07T21:20:47-03:00",
    "status": "parcial",
@@ -2449,19 +2525,6 @@
    ],
    "varridas": 618,
    "total_encontradas": 15,
-   "novas": 1,
-   "erro": null
-  },
-  {
-   "id": "r20261007144105",
-   "started_at": "2026-10-07T14:41:05-03:00",
-   "status": "concluida",
-   "fontes": [
-    "DOU",
-    "Notas MS"
-   ],
-   "varridas": 683,
-   "total_encontradas": 14,
    "novas": 1,
    "erro": null
   }
