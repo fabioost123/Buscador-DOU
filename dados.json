@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-06T16:03:43-03:00",
+ "gerado_em": "2026-12-07T21:20:47-03:00",
  "keywords": [
   "Capitão Leônidas Marques",
   "atenção primária",
@@ -18,6 +18,29 @@
   "DO1"
  ],
  "pubs": [
+  {
+   "id": "nms-d633615feb2c",
+   "fonte": "Notas MS",
+   "titulo": "Nota Técnica nº 52/2026-COASV/CGAEQ/DESF/SAPS/MS",
+   "tipo": "Nota Técnica",
+   "orgao": "Ministério da Saúde",
+   "hierarquia": "COASV/CGAEQ/DESF/SAPS/MS",
+   "detalhe": "COASV/CGAEQ/DESF/SAPS/MS",
+   "resumo": "A presente Nota Técnica tem por objetivo orientar os(as) gestores(as) municipais da Atenção Primária à Saúde (APS), nos estados integrantes da Amazônia Legal, quanto ao acesso, ao preenchimento e à atualização mensal do Questionário Amazônia Legal, disponibilizado no sistema e-Gestor APS pelo Ministério da Saúde.",
+   "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-no-52-2026-coasv-cgaeq-desf-saps-ms.pdf/view",
+   "secao": "",
+   "edicao": "",
+   "pagina": "",
+   "data_publicacao": "2026-12-07",
+   "first_seen_at": "2026-12-07",
+   "palavras": [
+    "atenção primária"
+   ],
+   "nivel": "medio",
+   "motivo": "Cita atenção primária; Assinada pela SAPS (Atenção Primária).",
+   "impacto": "Relacionada a atenção primária; confira na publicação se afeta rotinas, prazos ou repasses do município.",
+   "tema": "A presente Nota Técnica tem por objetivo orientar os(as) gestores(as)…"
+  },
   {
    "id": "nms-b3620fb8e317",
    "fonte": "Notas MS",
@@ -1663,6 +1686,19 @@
  ],
  "runs": [
   {
+   "id": "r20261207212047",
+   "started_at": "2026-12-07T21:20:47-03:00",
+   "status": "parcial",
+   "fontes": [
+    "DOU",
+    "Notas MS"
+   ],
+   "varridas": 30,
+   "total_encontradas": 14,
+   "novas": 1,
+   "erro": "DOU DO1 de 07/12/2026: 404 Client Error: Not Found for url: https://www.in.gov.br/leiturajornal?data=07-12-2026&secao=do1"
+  },
+  {
    "id": "r20261206160343",
    "started_at": "2026-12-06T16:03:43-03:00",
    "status": "concluida",
@@ -2427,19 +2463,6 @@
    "varridas": 683,
    "total_encontradas": 14,
    "novas": 1,
-   "erro": null
-  },
-  {
-   "id": "r20261006162158",
-   "started_at": "2026-10-06T16:21:58-03:00",
-   "status": "concluida",
-   "fontes": [
-    "DOU",
-    "Notas MS"
-   ],
-   "varridas": 696,
-   "total_encontradas": 13,
-   "novas": 0,
    "erro": null
   }
  ]
