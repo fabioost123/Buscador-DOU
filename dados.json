@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-08T19:13:19-03:00",
+ "gerado_em": "2026-12-09T22:18:18-03:00",
  "keywords": [
   "Capitão Leônidas Marques",
   "atenção primária",
@@ -18,6 +18,50 @@
   "DO1"
  ],
  "pubs": [
+  {
+   "id": "nms-e6ec13b911d1",
+   "fonte": "Notas MS",
+   "titulo": "Nota Técnica Conjunta nº 440/2026-REDE ALYNE/DAHUD/DAET/SAES/DGCI/SAPS/MS",
+   "tipo": "Nota Técnica Conjunta",
+   "orgao": "Ministério da Saúde",
+   "hierarquia": "REDE ALYNE/DAHUD/DAET/SAES/DGCI/SAPS/MS",
+   "detalhe": "REDE ALYNE/DAHUD/DAET/SAES/DGCI/SAPS/MS",
+   "resumo": "Parâmetros técnicos para organização, implantação e qualificação dos Ambulatórios de Seguimento do Recém-Nascido e da Criança Egressos de Unidades Neonatais (ASEG), no âmbito da Rede Alyne, em articulação com a Atenção Primária à Saúde, Atenção Ambulatorial Especializada, Atenção Domiciliar e Rede de Cuidados à Pessoa com Deficiência.",
+   "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-conjunta-no-440-2026.pdf/view",
+   "secao": "",
+   "edicao": "",
+   "pagina": "",
+   "data_publicacao": "2026-12-09",
+   "first_seen_at": "2026-12-09",
+   "palavras": [
+    "atenção primária"
+   ],
+   "nivel": "medio",
+   "motivo": "Cita atenção primária; Assinada pela SAPS (Atenção Primária).",
+   "impacto": "Relacionada a atenção primária; confira na publicação se afeta rotinas, prazos ou repasses do município.",
+   "tema": "Parâmetros técnicos para organização, implantação e qualificação dos…"
+  },
+  {
+   "id": "nms-7a5647d92fd9",
+   "fonte": "Notas MS",
+   "titulo": "Nota Técnica nº 101/2026-COAFMO/CGAFAE/DAF/SCTIE/MS",
+   "tipo": "Nota Técnica",
+   "orgao": "Ministério da Saúde",
+   "hierarquia": "COAFMO/CGAFAE/DAF/SCTIE/MS",
+   "detalhe": "COAFMO/CGAFAE/DAF/SCTIE/MS",
+   "resumo": "Orientações gerais às Secretarias de Saúde dos Estados e do Distrito Federal (SES) sobre a participação nas Intenções de Registro de Preços (IRPs) para aquisição de medicamentos da modalidade de negociação nacional do Componente da Assistência Farmacêutica em Oncologia (AF-Onco).",
+   "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-no-101-2026-coafmo-cgafae-daf-sctie-ms.pdf/view",
+   "secao": "",
+   "edicao": "",
+   "pagina": "",
+   "data_publicacao": "2026-12-09",
+   "first_seen_at": "2026-12-09",
+   "palavras": [],
+   "nivel": "baixo",
+   "motivo": "Não foi possível confirmar município, abrangência geral ou programa específico aplicável.",
+   "impacto": "Impacto municipal não identificado automaticamente.",
+   "tema": "Orientações gerais às Secretarias de Saúde dos Estados e do Distrito Federal…"
+  },
   {
    "id": "nms-96a4081ed1bc",
    "fonte": "Notas MS",
@@ -1749,6 +1793,19 @@
  ],
  "runs": [
   {
+   "id": "r20261209221818",
+   "started_at": "2026-12-09T22:18:18-03:00",
+   "status": "parcial",
+   "fontes": [
+    "DOU",
+    "Notas MS"
+   ],
+   "varridas": 30,
+   "total_encontradas": 16,
+   "novas": 2,
+   "erro": "DOU DO1 de 09/12/2026: não encontrei a lista de matérias na página (o site pode ter mudado a estrutura ou bloqueado o acesso automático) | DOU DO1 de 08/12/2026: não encontrei a lista de matérias na página (o site pode ter mudado a estrutura ou bloqueado o acesso automático)"
+  },
+  {
    "id": "r20261208191319",
    "started_at": "2026-12-08T19:13:19-03:00",
    "status": "parcial",
@@ -2512,19 +2569,6 @@
    ],
    "varridas": 665,
    "total_encontradas": 12,
-   "novas": 1,
-   "erro": null
-  },
-  {
-   "id": "r20261008144515",
-   "started_at": "2026-10-08T14:45:15-03:00",
-   "status": "concluida",
-   "fontes": [
-    "DOU",
-    "Notas MS"
-   ],
-   "varridas": 618,
-   "total_encontradas": 15,
    "novas": 1,
    "erro": null
   }
