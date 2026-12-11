@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-09T22:18:18-03:00",
+ "gerado_em": "2026-12-11T01:11:04-03:00",
  "keywords": [
   "Capitão Leônidas Marques",
   "atenção primária",
@@ -18,6 +18,29 @@
   "DO1"
  ],
  "pubs": [
+  {
+   "id": "nms-7499f99f30dc",
+   "fonte": "Notas MS",
+   "titulo": "Nota Técnica nº 48/2026-COASV/CGAEQ/DESF/SAPS/MS",
+   "tipo": "Nota Técnica",
+   "orgao": "Ministério da Saúde",
+   "hierarquia": "COASV/CGAEQ/DESF/SAPS/MS",
+   "detalhe": "COASV/CGAEQ/DESF/SAPS/MS",
+   "resumo": "Trata-se de Nota Técnica com recomendações aos gestores e profi ssionais que atuam na Atenção Primária à Saúde (APS) do Sistema Único deSaúde (SUS), acerca da atuação nas etapas de resposta e recuperação às emergências climáticas por seca, estiagem e incêndios fl orestais, com ênfase napromoção da equidade em saúde.",
+   "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-no-48-2026-coasv-cgaeq-desf-saps-ms.pdf/view",
+   "secao": "",
+   "edicao": "",
+   "pagina": "",
+   "data_publicacao": "2026-12-10",
+   "first_seen_at": "2026-12-10",
+   "palavras": [
+    "atenção primária"
+   ],
+   "nivel": "medio",
+   "motivo": "Cita atenção primária; Assinada pela SAPS (Atenção Primária).",
+   "impacto": "Relacionada a atenção primária; confira na publicação se afeta rotinas, prazos ou repasses do município.",
+   "tema": "Nota Técnica com recomendações aos gestores e profi ssionais que atuam na…"
+  },
   {
    "id": "nms-e6ec13b911d1",
    "fonte": "Notas MS",
@@ -1793,6 +1816,19 @@
  ],
  "runs": [
   {
+   "id": "r20261211011104",
+   "started_at": "2026-12-11T01:11:04-03:00",
+   "status": "parcial",
+   "fontes": [
+    "DOU",
+    "Notas MS"
+   ],
+   "varridas": 30,
+   "total_encontradas": 14,
+   "novas": 1,
+   "erro": "DOU DO1 de 11/12/2026: não encontrei a lista de matérias na página (o site pode ter mudado a estrutura ou bloqueado o acesso automático) | DOU DO1 de 10/12/2026: não encontrei a lista de matérias na página (o site pode ter mudado a estrutura ou bloqueado o acesso automático)"
+  },
+  {
    "id": "r20261209221818",
    "started_at": "2026-12-09T22:18:18-03:00",
    "status": "parcial",
@@ -2556,19 +2592,6 @@
    ],
    "varridas": 445,
    "total_encontradas": 13,
-   "novas": 1,
-   "erro": null
-  },
-  {
-   "id": "r20261009142119",
-   "started_at": "2026-10-09T14:21:19-03:00",
-   "status": "concluida",
-   "fontes": [
-    "DOU",
-    "Notas MS"
-   ],
-   "varridas": 665,
-   "total_encontradas": 12,
    "novas": 1,
    "erro": null
   }
