@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-13T23:21:03-03:00",
+ "gerado_em": "2026-12-15T05:19:16-03:00",
  "keywords": [
   "Capitão Leônidas Marques",
   "atenção primária",
@@ -1816,6 +1816,19 @@
  ],
  "runs": [
   {
+   "id": "r20261215051916",
+   "started_at": "2026-12-15T05:19:16-03:00",
+   "status": "parcial",
+   "fontes": [
+    "DOU",
+    "Notas MS"
+   ],
+   "varridas": 30,
+   "total_encontradas": 14,
+   "novas": 0,
+   "erro": "DOU DO1 de 15/12/2026: não encontrei a lista de matérias na página (o site pode ter mudado a estrutura ou bloqueado o acesso automático) | DOU DO1 de 14/12/2026: não encontrei a lista de matérias na página (o site pode ter mudado a estrutura ou bloqueado o acesso automático)"
+  },
+  {
    "id": "r20261213232103",
    "started_at": "2026-12-13T23:21:03-03:00",
    "status": "concluida",
@@ -2578,19 +2591,6 @@
     "Notas MS"
    ],
    "varridas": 761,
-   "total_encontradas": 12,
-   "novas": 0,
-   "erro": null
-  },
-  {
-   "id": "r20261013145737",
-   "started_at": "2026-10-13T14:57:37-03:00",
-   "status": "concluida",
-   "fontes": [
-    "DOU",
-    "Notas MS"
-   ],
-   "varridas": 463,
    "total_encontradas": 12,
    "novas": 0,
    "erro": null
