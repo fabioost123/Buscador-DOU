@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-16T01:56:32-03:00",
+ "gerado_em": "2026-12-16T17:09:32-03:00",
  "keywords": [
   "Capitão Leônidas Marques",
   "atenção primária",
@@ -18,6 +18,27 @@
   "DO1"
  ],
  "pubs": [
+  {
+   "id": "nms-5906cd4b92a6",
+   "fonte": "Notas MS",
+   "titulo": "Nota Técnica nº 27/2026-COVISI/CGGAS/DAPSI/SESAI/MS",
+   "tipo": "Nota Técnica",
+   "orgao": "Ministério da Saúde",
+   "hierarquia": "COVISI/CGGAS/DAPSI/SESAI/MS",
+   "detalhe": "COVISI/CGGAS/DAPSI/SESAI/MS",
+   "resumo": "Esta nota apresenta orientações técnicas para manejo clínico, monitoramento e classificação de risco dos casos de Síndrome Gripal (SG) e Síndrome Respiratória Aguda Grave (Srag) nos territórios indígenas assistidos pelos Distritos Sanitários Especiais Indígenas (Dsei), bem como a remoção de pacientes do território indígena para serviços de referência, considerando as especificidades socioculturais, geográficas e logísticas do Subsistema de Atenção à Saúde Indígena (SasiSUS).",
+   "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-no-272026-covisicggasdapsisesaims.pdf/view",
+   "secao": "",
+   "edicao": "",
+   "pagina": "",
+   "data_publicacao": "2026-12-16",
+   "first_seen_at": "2026-12-16",
+   "palavras": [],
+   "nivel": "baixo",
+   "motivo": "Não foi possível confirmar município, abrangência geral ou programa específico aplicável.",
+   "impacto": "Impacto municipal não identificado automaticamente.",
+   "tema": "Esta nota apresenta orientações técnicas para manejo clínico, monitoramento e…"
+  },
   {
    "id": "nms-fc73ad077d9a",
    "fonte": "Notas MS",
@@ -1858,6 +1879,19 @@
  ],
  "runs": [
   {
+   "id": "r20261216170932",
+   "started_at": "2026-12-16T17:09:32-03:00",
+   "status": "parcial",
+   "fontes": [
+    "DOU",
+    "Notas MS"
+   ],
+   "varridas": 30,
+   "total_encontradas": 16,
+   "novas": 1,
+   "erro": "DOU DO1 de 16/12/2026: não encontrei a lista de matérias na página (o site pode ter mudado a estrutura ou bloqueado o acesso automático) | DOU DO1 de 15/12/2026: não encontrei a lista de matérias na página (o site pode ter mudado a estrutura ou bloqueado o acesso automático)"
+  },
+  {
    "id": "r20261216015632",
    "started_at": "2026-12-16T01:56:32-03:00",
    "status": "parcial",
@@ -2622,19 +2656,6 @@
    "varridas": 703,
    "total_encontradas": 19,
    "novas": 5,
-   "erro": null
-  },
-  {
-   "id": "r20261015123048",
-   "started_at": "2026-10-15T12:30:48-03:00",
-   "status": "concluida",
-   "fontes": [
-    "DOU",
-    "Notas MS"
-   ],
-   "varridas": 627,
-   "total_encontradas": 15,
-   "novas": 4,
    "erro": null
   }
  ]
