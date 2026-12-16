@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-15T05:19:16-03:00",
+ "gerado_em": "2026-12-16T01:56:32-03:00",
  "keywords": [
   "Capitão Leônidas Marques",
   "atenção primária",
@@ -18,6 +18,48 @@
   "DO1"
  ],
  "pubs": [
+  {
+   "id": "nms-fc73ad077d9a",
+   "fonte": "Notas MS",
+   "titulo": "Nota Técnica nº 42/2026-COCANI/CGCAN/DECAN/SAES/MS",
+   "tipo": "Nota Técnica",
+   "orgao": "Ministério da Saúde",
+   "hierarquia": "COCANI/CGCAN/DECAN/SAES/MS",
+   "detalhe": "COCANI/CGCAN/DECAN/SAES/MS",
+   "resumo": "Trata-se de orientações aos gestores estaduais, municipais e distrital de saúde e aos estabelecimentos de saúde habilitados para a realização de procedimentos de radioterapia no Sistema Único de Saúde (SUS), acerca da alteração dos atributos de compatibilidade diagnóstica dos procedimentos radioterápicos relacionados ao tratamento do neuroblastoma.",
+   "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-no-42-tratamento-neuroblastoma.pdf/view",
+   "secao": "",
+   "edicao": "",
+   "pagina": "",
+   "data_publicacao": "2026-12-15",
+   "first_seen_at": "2026-12-15",
+   "palavras": [],
+   "nivel": "baixo",
+   "motivo": "Não foi possível confirmar município, abrangência geral ou programa específico aplicável.",
+   "impacto": "Impacto municipal não identificado automaticamente.",
+   "tema": "Orientações aos gestores estaduais, municipais e distrital de saúde e aos…"
+  },
+  {
+   "id": "nms-ff30a417cc00",
+   "fonte": "Notas MS",
+   "titulo": "Nota Técnica nº 130/2026-CGICI/DPNI/SVSA/MS",
+   "tipo": "Nota Técnica",
+   "orgao": "Ministério da Saúde",
+   "hierarquia": "CGICI/DPNI/SVSA/MS",
+   "detalhe": "CGICI/DPNI/SVSA/MS",
+   "resumo": "Recomendações para a administração da vacina rotavírus humano G1P [8] (atenuada) em crianças hospitalizadas em unidades neonatais e pediátricas.",
+   "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-no-130-2026-cgici-dpni-svsa-ms.pdf/view",
+   "secao": "",
+   "edicao": "",
+   "pagina": "",
+   "data_publicacao": "2026-12-15",
+   "first_seen_at": "2026-12-15",
+   "palavras": [],
+   "nivel": "baixo",
+   "motivo": "Não foi possível confirmar município, abrangência geral ou programa específico aplicável.",
+   "impacto": "Impacto municipal não identificado automaticamente.",
+   "tema": "Recomendações para a administração da vacina rotavírus humano G1P [8]…"
+  },
   {
    "id": "nms-7499f99f30dc",
    "fonte": "Notas MS",
@@ -1816,6 +1858,19 @@
  ],
  "runs": [
   {
+   "id": "r20261216015632",
+   "started_at": "2026-12-16T01:56:32-03:00",
+   "status": "parcial",
+   "fontes": [
+    "DOU",
+    "Notas MS"
+   ],
+   "varridas": 30,
+   "total_encontradas": 15,
+   "novas": 2,
+   "erro": "DOU DO1 de 16/12/2026: não encontrei a lista de matérias na página (o site pode ter mudado a estrutura ou bloqueado o acesso automático) | DOU DO1 de 15/12/2026: não encontrei a lista de matérias na página (o site pode ter mudado a estrutura ou bloqueado o acesso automático)"
+  },
+  {
    "id": "r20261215051916",
    "started_at": "2026-12-15T05:19:16-03:00",
    "status": "parcial",
@@ -2580,19 +2635,6 @@
    "varridas": 627,
    "total_encontradas": 15,
    "novas": 4,
-   "erro": null
-  },
-  {
-   "id": "r20261014124257",
-   "started_at": "2026-10-14T12:42:57-03:00",
-   "status": "concluida",
-   "fontes": [
-    "DOU",
-    "Notas MS"
-   ],
-   "varridas": 761,
-   "total_encontradas": 12,
-   "novas": 0,
    "erro": null
   }
  ]
