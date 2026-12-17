@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-16T17:09:32-03:00",
+ "gerado_em": "2026-12-17T14:05:23-03:00",
  "keywords": [
   "Capitão Leônidas Marques",
   "atenção primária",
@@ -38,6 +38,27 @@
    "motivo": "Não foi possível confirmar município, abrangência geral ou programa específico aplicável.",
    "impacto": "Impacto municipal não identificado automaticamente.",
    "tema": "Esta nota apresenta orientações técnicas para manejo clínico, monitoramento e…"
+  },
+  {
+   "id": "nms-0b0c3ac0ae3c",
+   "fonte": "Notas MS",
+   "titulo": "Nota Técnica nº 77/2026-INAEP/DECIT/SCTIE/MS",
+   "tipo": "Nota Técnica",
+   "orgao": "Ministério da Saúde",
+   "hierarquia": "INAEP/DECIT/SCTIE/MS",
+   "detalhe": "INAEP/DECIT/SCTIE/MS",
+   "resumo": "Fundamentação jurídica e pontos de atenção regulatória identificados na minuta de Resolução do Colegiado da Instância Nacional de Ética em Pesquisa – RCI, que disciplina os procedimentos de interposição, admissibilidade, instrução, análise e julgamento de recursos administrativos no âmbito do Sistema Nacional de Ética em Pesquisa com Seres Humanos (Sinep) e da Instância Nacional de Ética em Pesquisa (Inaep).",
+   "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-no-77-2026-inaep.pdf/view",
+   "secao": "",
+   "edicao": "",
+   "pagina": "",
+   "data_publicacao": "2026-12-16",
+   "first_seen_at": "2026-12-16",
+   "palavras": [],
+   "nivel": "baixo",
+   "motivo": "Não foi possível confirmar município, abrangência geral ou programa específico aplicável.",
+   "impacto": "Impacto municipal não identificado automaticamente.",
+   "tema": "Fundamentação jurídica e pontos de atenção regulatória identificados na minuta…"
   },
   {
    "id": "nms-fc73ad077d9a",
@@ -1879,6 +1900,19 @@
  ],
  "runs": [
   {
+   "id": "r20261217140523",
+   "started_at": "2026-12-17T14:05:23-03:00",
+   "status": "parcial",
+   "fontes": [
+    "DOU",
+    "Notas MS"
+   ],
+   "varridas": 30,
+   "total_encontradas": 16,
+   "novas": 1,
+   "erro": "DOU DO1 de 17/12/2026: não encontrei a lista de matérias na página (o site pode ter mudado a estrutura ou bloqueado o acesso automático) | DOU DO1 de 16/12/2026: não encontrei a lista de matérias na página (o site pode ter mudado a estrutura ou bloqueado o acesso automático)"
+  },
+  {
    "id": "r20261216170932",
    "started_at": "2026-12-16T17:09:32-03:00",
    "status": "parcial",
@@ -2643,19 +2677,6 @@
    "varridas": 404,
    "total_encontradas": 16,
    "novas": 0,
-   "erro": null
-  },
-  {
-   "id": "r20261016121445",
-   "started_at": "2026-10-16T12:14:45-03:00",
-   "status": "concluida",
-   "fontes": [
-    "DOU",
-    "Notas MS"
-   ],
-   "varridas": 703,
-   "total_encontradas": 19,
-   "novas": 5,
    "erro": null
   }
  ]
