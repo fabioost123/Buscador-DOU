@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-17T14:05:23-03:00",
+ "gerado_em": "2026-12-18T13:37:43-03:00",
  "keywords": [
   "Capitão Leônidas Marques",
   "atenção primária",
@@ -18,6 +18,69 @@
   "DO1"
  ],
  "pubs": [
+  {
+   "id": "nms-a351879f7448",
+   "fonte": "Notas MS",
+   "titulo": "Nota Técnica Conjunta nº 493/2026-DPNI/DATHI/SVSA/MS",
+   "tipo": "Nota Técnica Conjunta",
+   "orgao": "Ministério da Saúde",
+   "hierarquia": "DPNI/DATHI/SVSA/MS",
+   "detalhe": "DPNI/DATHI/SVSA/MS",
+   "resumo": "Atualização das recomendações e orientações para a operacionalização da estratégia de vacinação contra a mpox no território nacional.",
+   "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-conjunta-no-493-2026-dpni-dathi-svsa-ms.pdf/view",
+   "secao": "",
+   "edicao": "",
+   "pagina": "",
+   "data_publicacao": "2026-12-18",
+   "first_seen_at": "2026-12-18",
+   "palavras": [],
+   "nivel": "baixo",
+   "motivo": "Não foi possível confirmar município, abrangência geral ou programa específico aplicável.",
+   "impacto": "Impacto municipal não identificado automaticamente.",
+   "tema": "Atualização das recomendações e orientações para a operacionalização da…"
+  },
+  {
+   "id": "nms-70a73eb4254a",
+   "fonte": "Notas MS",
+   "titulo": "Nota Técnica Conjunta nº 460/2026-CGFAP/CGESCO/DESF/SAPS/MS",
+   "tipo": "Nota Técnica Conjunta",
+   "orgao": "Ministério da Saúde",
+   "hierarquia": "CGFAP/CGESCO/DESF/SAPS/MS",
+   "detalhe": "CGFAP/CGESCO/DESF/SAPS/MS",
+   "resumo": "Orientações para o registro, no Sistema de Cadastro Nacional de Estabelecimentos de Saúde (SCNES), dos bens do Combo de Equipamentos para Unidades Básicas de Saúde (UBS), doados pelo Ministério da Saúde aos municípios no âmbito do Programa de Aceleração do Crescimento (Novo PAC Saúde).",
+   "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-conjunta-no-460-2026-cgfap-cgesco-desf-saps-ms.pdf/view",
+   "secao": "",
+   "edicao": "",
+   "pagina": "",
+   "data_publicacao": "2026-12-18",
+   "first_seen_at": "2026-12-18",
+   "palavras": [],
+   "nivel": "medio",
+   "motivo": "Assinada pela SAPS (Atenção Primária).",
+   "impacto": "Relacionada a Atenção Primária; confira na publicação se afeta rotinas, prazos ou repasses do município.",
+   "tema": "Orientações para o registro, no Sistema de Cadastro Nacional de…"
+  },
+  {
+   "id": "nms-f0d8b85994d6",
+   "fonte": "Notas MS",
+   "titulo": "Nota Técnica Conjunta nº 421/2026-CGFAP/CGESCO/DESF/SAPS/MS",
+   "tipo": "Nota Técnica Conjunta",
+   "orgao": "Ministério da Saúde",
+   "hierarquia": "CGFAP/CGESCO/DESF/SAPS/MS",
+   "detalhe": "CGFAP/CGESCO/DESF/SAPS/MS",
+   "resumo": "Orientações para o registro, no Sistema de Cadastro Nacional de Estabelecimentos de Saúde (SCNES), dos bens do Combo de Equipamentos para Unidades Básicas de Saúde (UBS), doados pelo Ministério da Saúde aos municípios no âmbito do Programa de Aceleração do Crescimento (Novo PAC Saúde).",
+   "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-conjunta-no-421-2026-cgfap-cgesco-desf-saps-ms.pdf/view",
+   "secao": "",
+   "edicao": "",
+   "pagina": "",
+   "data_publicacao": "2026-12-18",
+   "first_seen_at": "2026-12-18",
+   "palavras": [],
+   "nivel": "medio",
+   "motivo": "Assinada pela SAPS (Atenção Primária).",
+   "impacto": "Relacionada a Atenção Primária; confira na publicação se afeta rotinas, prazos ou repasses do município.",
+   "tema": "Orientações para o registro, no Sistema de Cadastro Nacional de…"
+  },
   {
    "id": "nms-5906cd4b92a6",
    "fonte": "Notas MS",
@@ -1900,6 +1963,19 @@
  ],
  "runs": [
   {
+   "id": "r20261218133743",
+   "started_at": "2026-12-18T13:37:43-03:00",
+   "status": "parcial",
+   "fontes": [
+    "DOU",
+    "Notas MS"
+   ],
+   "varridas": 30,
+   "total_encontradas": 18,
+   "novas": 3,
+   "erro": "DOU DO1 de 18/12/2026: não encontrei a lista de matérias na página (o site pode ter mudado a estrutura ou bloqueado o acesso automático) | DOU DO1 de 17/12/2026: não encontrei a lista de matérias na página (o site pode ter mudado a estrutura ou bloqueado o acesso automático)"
+  },
+  {
    "id": "r20261217140523",
    "started_at": "2026-12-17T14:05:23-03:00",
    "status": "parcial",
@@ -2663,19 +2739,6 @@
    ],
    "varridas": 30,
    "total_encontradas": 12,
-   "novas": 0,
-   "erro": null
-  },
-  {
-   "id": "r20261017110434",
-   "started_at": "2026-10-17T11:04:34-03:00",
-   "status": "concluida",
-   "fontes": [
-    "DOU",
-    "Notas MS"
-   ],
-   "varridas": 404,
-   "total_encontradas": 16,
    "novas": 0,
    "erro": null
   }
