@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-20T12:57:19-03:00",
+ "gerado_em": "2026-12-21T17:04:43-03:00",
  "keywords": [
   "Capitão Leônidas Marques",
   "atenção primária",
@@ -1963,6 +1963,19 @@
  ],
  "runs": [
   {
+   "id": "r20261221170443",
+   "started_at": "2026-12-21T17:04:43-03:00",
+   "status": "erro",
+   "fontes": [
+    "DOU",
+    "Notas MS"
+   ],
+   "varridas": 0,
+   "total_encontradas": 0,
+   "novas": 0,
+   "erro": "DOU DO1 de 21/12/2026: HTTPSConnectionPool(host='www.gov.br', port=443): Max retries exceeded with url: /imprensanacional/pt-br (Caused by NewConnectionError(\"HTTPSConnection(host='www.gov.br', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\")) | Notas MS 2026 (item 0): HTTPSConnectionPool(host='www.gov.br', port=443): Max retries exceeded with url: /saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026 (Caused by NewConnectionError(\"HTTPSConnection(host='www.gov.br', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+  },
+  {
    "id": "r20261220125719",
    "started_at": "2026-12-20T12:57:19-03:00",
    "status": "concluida",
@@ -2727,19 +2740,6 @@
    "varridas": 739,
    "total_encontradas": 13,
    "novas": 1,
-   "erro": null
-  },
-  {
-   "id": "r20261020123401",
-   "started_at": "2026-10-20T12:34:01-03:00",
-   "status": "concluida",
-   "fontes": [
-    "DOU",
-    "Notas MS"
-   ],
-   "varridas": 819,
-   "total_encontradas": 12,
-   "novas": 0,
    "erro": null
   }
  ]
