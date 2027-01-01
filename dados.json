@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-31T15:26:15-03:00",
+ "gerado_em": "2027-01-01T15:44:56-03:00",
  "keywords": [
   "Capitão Leônidas Marques",
   "atenção primária",
@@ -2864,6 +2864,19 @@
  ],
  "runs": [
   {
+   "id": "r20270101154456",
+   "started_at": "2027-01-01T15:44:56-03:00",
+   "status": "parcial",
+   "fontes": [
+    "DOU",
+    "Notas MS"
+   ],
+   "varridas": 30,
+   "total_encontradas": 10,
+   "novas": 0,
+   "erro": "DOU DO1 de 01/01/2027: 502 Server Error: Bad Gateway for url: https://www.in.gov.br/leiturajornal?data=01-01-2027&secao=do1 | DOU DO1 de 31/12/2026: 502 Server Error: Bad Gateway for url: https://www.in.gov.br/leiturajornal?data=31-12-2026&secao=do1"
+  },
+  {
    "id": "r20261231152615",
    "started_at": "2026-12-31T15:26:15-03:00",
    "status": "concluida",
@@ -3620,19 +3633,6 @@
   {
    "id": "r20261101140012",
    "started_at": "2026-11-01T14:00:12-03:00",
-   "status": "concluida",
-   "fontes": [
-    "DOU",
-    "Notas MS"
-   ],
-   "varridas": 30,
-   "total_encontradas": 6,
-   "novas": 0,
-   "erro": null
-  },
-  {
-   "id": "r20261031125727",
-   "started_at": "2026-10-31T12:57:27-03:00",
    "status": "concluida",
    "fontes": [
     "DOU",
